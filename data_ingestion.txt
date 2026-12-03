@@ -1,2 +1,12 @@
+
 Hey. I am ingesting the data in the file.  (Bug is fixed)
 let do some work in the project
+=======
+Hey. I am ingesting the data in the file.
+let do some work in the project
+
+
+Hi I AM LEARNING GIT....
+I am fixing the bug. dont touch
+ bugfix2
+ 
